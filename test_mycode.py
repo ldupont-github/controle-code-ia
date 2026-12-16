@@ -17,8 +17,6 @@ class TestDivision:
         assert division(1, 3) == pytest.approx(0.333, rel=1e-2)
 
     def test_division_par_zero_leve_valueerror(self):
-        if b == 0:
-            raise ValueError("Division par zéro impossible")
         with pytest.raises(ValueError):
             division(10, 0)
 
